@@ -7,20 +7,20 @@
 <meta name="description" content="Уткиржон Баходирович Шаропов — профессор, доктор физико-математических наук, главный научный сотрудник Физико-технического института имени С. А. Азимова АН РУз (Ташкент). Дефекты в широкозонных кристаллах, электронная спектроскопия, вакуумные технологии, особо чистый кремний, высокоэнтропийные сплавы.">
 <meta name="author" content="Utkirjon Bahodirovich Sharopov">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="https://sharopov.uz/">
+<link rel="canonical" href="https://utkirstar.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Utkirjon Sharopov">
 <meta property="og:title" content="Уткиржон Шаропов — профессор, д.ф.-м.н.">
 <meta property="og:description" content="Уткиржон Баходирович Шаропов — профессор, доктор физико-математических наук, главный научный сотрудник Физико-технического института имени С. А. Азимова АН РУз (Ташкент). Дефекты в широкозонных кристаллах, электронная спектроскопия, вакуумные технологии, особо чистый кремний, высокоэнтропийные сплавы.">
-<meta property="og:url" content="https://sharopov.uz/">
-<meta property="og:image" content="https://sharopov.uz/portrait.jpg">
+<meta property="og:url" content="https://utkirstar.github.io/">
+<meta property="og:image" content="https://utkirstar.github.io/portrait.jpg">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:locale:alternate" content="uz_UZ">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Уткиржон Шаропов — профессор, д.ф.-м.н.">
 <meta name="twitter:description" content="Уткиржон Баходирович Шаропов — профессор, доктор физико-математических наук, главный научный сотрудник Физико-технического института имени С. А. Азимова АН РУз (Ташкент). Дефекты в широкозонных кристаллах, электронная спектроскопия, вакуумные технологии, особо чистый кремний, высокоэнтропийные сплавы.">
-<meta name="twitter:image" content="https://sharopov.uz/portrait.jpg">
+<meta name="twitter:image" content="https://utkirstar.github.io/portrait.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -41,8 +41,8 @@
  "familyName": "Sharopov",
  "jobTitle": "Professor, Principal Researcher",
  "description": "Professor, DSc in Physical and Mathematical Sciences. Defects in wide-bandgap crystals, electron spectroscopy, vacuum technology, ultra-pure silicon, high-entropy alloys.",
- "url": "https://sharopov.uz/",
- "image": "https://sharopov.uz/portrait.jpg",
+ "url": "https://utkirstar.github.io/",
+ "image": "https://utkirstar.github.io/portrait.jpg",
  "email": "mailto:utkirstar@gmail.com",
  "affiliation": {
   "@type": "Organization",
@@ -76,11 +76,12 @@
   "uz",
   "en"
  ],
+ "identifier": "https://orcid.org/0000-0002-7962-0426",
  "sameAs": [
+  "https://orcid.org/0000-0002-7962-0426",
   "https://www.scopus.com/authid/detail.uri?authorId=55606947600",
-  "https://orcid.org/0000-0000-0000-0000",
-  "https://scholar.google.com/citations?user=ЗАМЕНИ",
-  "https://www.researchgate.net/profile/ЗАМЕНИ",
+  "https://scholar.google.com/citations?user=JoADG6QAAAAJ",
+  "https://www.researchgate.net/profile/Utkirjon-Sharopov",
   "https://t.me/utkirstar"
  ]
 }
@@ -215,6 +216,15 @@
     border-bottom:1px solid var(--line)}
   .pub a.doi:hover{color:var(--accent);border-color:var(--accent)}
   @media (max-width:560px){ .pub{grid-template-columns:1fr;gap:4px} .pub .yr{padding-top:0} }
+
+  .profiles{display:flex;flex-wrap:wrap;gap:7px}
+  .profiles a{
+    font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.03em;
+    text-decoration:none;color:var(--ink-2);background:var(--surface);
+    border:1px solid var(--line);border-radius:6px;padding:6px 10px;
+    transition:border-color .18s ease,color .18s ease;
+  }
+  .profiles a:hover{border-color:var(--accent);color:var(--accent)}
   .eyebrow{
     font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
     color:var(--muted);margin:0 0 14px;
@@ -333,10 +343,16 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 6.5L21 6"/></svg>
           <span class="mono" style="font-size:13.5px">utkirstar@gmail.com</span>
         </a>
-        <a class="btn" href="https://www.scopus.com/authid/detail.uri?authorId=55606947600" target="_blank" rel="noopener">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4 4"/></svg>
-          <span data-t="scopus">Профиль в Scopus</span>
-        </a>
+      </div>
+
+      <div class="rail-block">
+        <p class="rail-h" data-t="prof_title">Научные профили</p>
+        <div class="profiles">
+          <a href="https://orcid.org/0000-0002-7962-0426" target="_blank" rel="me noopener">ORCID</a>
+          <a href="https://www.scopus.com/authid/detail.uri?authorId=55606947600" target="_blank" rel="me noopener">Scopus</a>
+          <a href="https://scholar.google.com/citations?user=JoADG6QAAAAJ" target="_blank" rel="me noopener">Google Scholar</a>
+          <a href="https://www.researchgate.net/profile/Utkirjon-Sharopov" target="_blank" rel="me noopener">ResearchGate</a>
+        </div>
       </div>
 
       <div class="rail-block">
@@ -452,6 +468,7 @@ ru:{
  contact_title:"Связаться",
  tg:"Написать в Telegram",
  scopus:"Профиль в Scopus",
+ prof_title:"Научные профили",
  langs_title:"Языки",
  langs:"Русский, узбекский — свободно · английский — рабочий уровень",
  foot_l:"Ташкент, Узбекистан"
@@ -493,6 +510,7 @@ uz:{
  contact_title:"Bog‘lanish",
  tg:"Telegramda yozish",
  scopus:"Scopus profili",
+ prof_title:"Ilmiy profillar",
  langs_title:"Tillar",
  langs:"Rus va o‘zbek — erkin · ingliz — ishchi daraja",
  foot_l:"Toshkent, O‘zbekiston"
@@ -534,6 +552,7 @@ en:{
  contact_title:"Contact",
  tg:"Message on Telegram",
  scopus:"Scopus profile",
+ prof_title:"Research profiles",
  langs_title:"Languages",
  langs:"Russian and Uzbek — fluent · English — working level",
  foot_l:"Tashkent, Uzbekistan"
