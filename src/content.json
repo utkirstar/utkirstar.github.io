@@ -1,0 +1,521 @@
+{
+ "_readme": "Ручные данные сайта. manual: h-index Scopus / Web of Science / Google Scholar, число публикаций в Scopus, год начала работы. recent_exclude_dois: DOI работ, которые не показывать в «Новых публикациях». Цитирования OpenAlex и «Новые публикации» обновляет робот раз в месяц.",
+ "manual": {
+  "scopus_h": 14,
+  "wos_h": 13,
+  "scholar_h": 16,
+  "scopus_pubs": 54,
+  "career_start_year": 2003
+ },
+ "openalex_author": "A5080783179",
+ "telegram": "https://t.me/utkirstar",
+ "selected_publications": [
+  {
+   "y": "2025",
+   "j": "Joule",
+   "t": "Tailoring cobalt gradient distribution toward practical Ni95 cathode for high-energy-density lithium-ion battery",
+   "d": "10.1016/j.joule.2025.102229",
+   "r": "co"
+  },
+  {
+   "y": "2026",
+   "j": "Nano Letters",
+   "t": "Mitigating internal gliding of a high-voltage O3-type cathode via Na-site doping with high ionic potential cations",
+   "d": "10.1021/acs.nanolett.6c01195",
+   "r": "co"
+  },
+  {
+   "y": "2026",
+   "j": "Energy",
+   "t": "Experimental and theoretical analysis of thermo-hydraulic performance of a solar-collector-based hydronic floor heating system under climatic conditions of Uzbekistan",
+   "d": "10.1016/j.energy.2026.140399",
+   "r": "senior"
+  },
+  {
+   "y": "2026",
+   "j": "Solar Energy Materials and Solar Cells",
+   "t": "Mechanisms of impurity redistribution and removal in MG-Si during Tri-Arc melting",
+   "d": "10.1016/j.solmat.2026.114564",
+   "r": "senior"
+  },
+  {
+   "y": "2025",
+   "j": "Journal of Alloys and Compounds",
+   "t": "Comparative study of cobalt ferrite nanoparticles synthesized by solar and conventional methods",
+   "d": "10.1016/j.jallcom.2025.184240",
+   "r": "first"
+  },
+  {
+   "y": "2024",
+   "j": "Vacuum",
+   "t": "Exploring electron energy dependencies in the formation of surface charge on ZnO crystals",
+   "d": "10.1016/j.vacuum.2024.113395",
+   "r": "first"
+  },
+  {
+   "y": "2023",
+   "j": "Vacuum",
+   "t": "Comparative research of fluorine and colloidal aggregate formation on the surface of lithium fluoride thin films during electronic, ionic and thermal treatments",
+   "d": "10.1016/j.vacuum.2023.112133",
+   "r": "first"
+  },
+  {
+   "y": "2025",
+   "j": "Next Materials",
+   "t": "New challenges for lithium fluoride: from dosimeter to solid-state batteries (review)",
+   "d": "10.1016/j.nxmate.2025.100548",
+   "r": "first"
+  },
+  {
+   "y": "2025",
+   "j": "Ionics",
+   "t": "LiF: past, present and future in advanced material applications — insights into battery technology (review)",
+   "d": "10.1007/s11581-025-06491-y",
+   "r": "first"
+  },
+  {
+   "y": "2026",
+   "j": "Mineral Processing and Extractive Metallurgy Review",
+   "t": "Silicon purification: purity, energy and environmental trade-offs across five technological routes",
+   "d": "10.1080/08827508.2026.2716681",
+   "r": "senior"
+  },
+  {
+   "y": "2026",
+   "j": "Journal of Alloys and Metallurgical Systems",
+   "t": "Silicon production technologies: historical evolution, energy and carbon footprint, and future perspectives",
+   "d": "10.1016/j.jalmes.2026.100271",
+   "r": "senior"
+  },
+  {
+   "y": "2026",
+   "j": "Materials Chemistry and Physics",
+   "t": "Nanostructured Nd-Fe-B permanent magnets via chemical synthesis: challenging physical fabrication methods",
+   "d": "10.1016/j.matchemphys.2025.131485",
+   "r": "senior"
+  },
+  {
+   "y": "2025",
+   "j": "Vacuum",
+   "t": "Green synthesis of high-purity hexagonal boron nitride nanoparticles",
+   "d": "10.1016/j.vacuum.2025.114386",
+   "r": "co"
+  },
+  {
+   "y": "2022",
+   "j": "Silicon",
+   "t": "Controlling the low-temperature ionic purification of a silicon surface by electron spectroscopy",
+   "d": "10.1007/s12633-021-01268-0",
+   "r": "first"
+  },
+  {
+   "y": "2022",
+   "j": "Materials Today Communications",
+   "t": "First-principles calculations on the electronic structure and thermoelectric properties of quaternary Heusler compounds LiScPtSi and LiScPdGe",
+   "d": "10.1016/j.mtcomm.2022.103961",
+   "r": "co"
+  }
+ ],
+ "text": {
+  "ru": {
+   "inst": "Физико-технический институт имени С. А. Азимова · Академия наук Республики Узбекистан · Ташкент",
+   "name": "Шаропов Ўткиржон Баходирович",
+   "role": "<b>Главный научный сотрудник</b><br>Профессор · доктор физико-математических наук (DSc)",
+   "spec": "Специальность 01.04.04 — физическая электроника",
+   "lede": "{Y} экспериментальной работы в физике твёрдого тела и материаловедении: дефекты в широкозонных кристаллах, электронная спектроскопия поверхности, вакуумные технологии, особо чистый кремний и высокоэнтропийные сплавы.",
+   "metrics_title": "Наукометрия",
+   "dir_title": "Направления исследований",
+   "dirs": [
+    {
+     "t": [
+      "LiF",
+      "SiO₂",
+      "ZnO"
+     ],
+     "h": "Дефекты в широкозонных кристаллах",
+     "p": "Спектральный анализ центров окраски и радиационных дефектов; электронные уровни твёрдых тел."
+    },
+    {
+     "t": [
+      "XPS",
+      "UPS",
+      "MoO₃"
+     ],
+     "h": "Электронная спектроскопия",
+     "p": "Электронная структура поверхности и интерфейсов органика/оксид, в том числе фуран-фениленовые со-олигомеры."
+    },
+    {
+     "t": [
+      "Si 7N",
+      "CZ"
+     ],
+     "h": "Особо чистый кремний",
+     "p": "Методы глубокой очистки кремния и выращивание монокристаллов методом Чохральского."
+    },
+    {
+     "t": [
+      "NiCoCrFeAl",
+      "RHEA"
+     ],
+     "h": "Высокоэнтропийные сплавы",
+     "p": "Синтез в дуговой, индукционной и солнечной печах; структура, фазовый состав и механические свойства."
+    },
+    {
+     "t": [
+      "Ar⁺",
+      "SRIM"
+     ],
+     "h": "Вакуумные технологии и ионная обработка",
+     "p": "Ионная очистка кремниевых пластин со спектрометрическим контролем; моделирование радиационных повреждений."
+    },
+    {
+     "t": [
+      "TiO₂",
+      "CoFe₂O₄"
+     ],
+     "h": "Солнечная энергетика и фотокатализ",
+     "p": "Солнечная термохимия водорода, фотокаталитические покрытия, ферриты."
+    },
+    {
+     "t": [
+      "¹⁸F-ФДГ"
+     ],
+     "h": "Ядерная медицина",
+     "p": "Эксплуатация медицинского циклотрона GE MiniTrace и наработка радиофармпрепаратов."
+    }
+   ],
+   "pub_title": "Избранные публикации",
+   "book_meta": "Монография · SpringerBriefs in Materials · Springer Nature, 2024 · единственный автор",
+   "pub_note": "Полный список публикаций — в профиле Scopus.",
+   "roles": {
+    "first": "первый автор",
+    "senior": "старший автор",
+    "co": "соавтор"
+   },
+   "proj_title": "Текущие проекты",
+   "projs": [
+    {
+     "c": "UltraSi 7N",
+     "h": "Слитки особо чистого кремния",
+     "p": "Получение кремния чистотой 7N и контроль примесного состава."
+    },
+    {
+     "c": "CZ-80A",
+     "h": "Ввод в эксплуатацию установки Чохральского",
+     "p": "Восстановление вакуумной системы и получение первых монокристаллических слитков."
+    },
+    {
+     "c": "HEA / RHEA",
+     "h": "Высокоэнтропийные сплавы для аэрокосмических применений",
+     "p": "Сравнительный синтез на трёх типах печей, аттестация методами XRD, SEM/EDX и микротвёрдости."
+    },
+    {
+     "c": "Si · обзор",
+     "h": "Обзор методов очистки кремния",
+     "p": "Коллективная обзорная работа по технологиям получения кремния солнечного и электронного качества."
+    },
+    {
+     "c": "MoO₃ / OSC",
+     "h": "Интерфейсы органических полупроводников с оксидами",
+     "p": "Совместная работа с Санкт-Петербургским государственным университетом."
+    },
+    {
+     "c": "CoFe₂O₄",
+     "h": "Синтез кобальтового феррита",
+     "p": "Получение и характеризация магнитных наноструктур."
+    }
+   ],
+   "serv_title": "Экспертиза и научное сообщество",
+   "servs": [
+    "Рецензент журнала Scientific Reports",
+    "Рецензент журнала Applied Solar Energy",
+    "Член программного комитета всероссийской конференции по электронным, спиновым и квантовым процессам в молекулярных и кристаллических системах",
+    "Научное руководство докторантами",
+    "Международные коллаборации: Россия, Индия, Беларусь"
+   ],
+   "serv_note": "Открыт к совместным работам, рецензированию и научному руководству.",
+   "contact_title": "Связаться",
+   "tg": "Написать в Telegram",
+   "prof_title": "Научные профили",
+   "langs_title": "Языки",
+   "langs": "Русский, узбекский — свободно · английский — рабочий уровень",
+   "foot_l": "Ташкент, Узбекистан",
+   "m_scopus_h": "h-index, Scopus",
+   "m_oa_cit": "цитирований, OpenAlex",
+   "m_years": "{years_word} научной работы",
+   "metrics_note": "Цитирования по OpenAlex и список новых публикаций обновляются автоматически каждый месяц.",
+   "recent_title": "Новые публикации",
+   "recent_note": "Обновляется автоматически по данным OpenAlex.",
+   "m_wos_h": "h-index, Web of Science",
+   "m_scholar_h": "h-index, Google Scholar",
+   "m_scopus_pubs": "{pubs_word} в Scopus"
+  },
+  "uz": {
+   "inst": "S. A. Azimov nomidagi Fizika-texnika instituti · Özbekiston Respublikasi Fanlar akademiyasi · Toşkent",
+   "name": "Sharopov Utkirjon Bahodirovich",
+   "role": "<b>Boş ilmiy xodim</b><br>Professor · fizika-matematika fanlari doktori (DSc)",
+   "spec": "Mutaxassislik 01.04.04 — fizik elektronika",
+   "lede": "Qattiq jism fizikasi va materialşunoslik sohasida {Y} yillik eksperimental tajriba: keng taqiqlangan zonali kristallardagi nuqsonlar, elektron spektroskopiya, vakuum texnologiyalari, öta toza kremniy va yuqori entropiyali qotişmalar.",
+   "metrics_title": "Ilmiy körsatkiçlar",
+   "dir_title": "Ilmiy yönalişlar",
+   "dirs": [
+    {
+     "t": [
+      "LiF",
+      "SiO₂",
+      "ZnO"
+     ],
+     "h": "Keng taqiqlangan zonali kristallardagi nuqsonlar",
+     "p": "Rang markazlari va radiatsion nuqsonlarning spektral tahlili; qattiq jismlarning elektron sathlari."
+    },
+    {
+     "t": [
+      "XPS",
+      "UPS",
+      "MoO₃"
+     ],
+     "h": "Elektron spektroskopiya",
+     "p": "Sirt va organik/oksid çegaralarining elektron tuzilişi, şu jumladan furan-fenilen köp-oligomerlari."
+    },
+    {
+     "t": [
+      "Si 7N",
+      "CZ"
+     ],
+     "h": "Öta toza kremniy",
+     "p": "Kremniyni çuqur tozalaş usullari va Chokralskiy usulida monokristall östiriş."
+    },
+    {
+     "t": [
+      "NiCoCrFeAl",
+      "RHEA"
+     ],
+     "h": "Yuqori entropiyali qotişmalar",
+     "p": "Yoy, induksion va quyoş peçlarida sintez; tuzilma, fazaviy tarkib va mexanik xossalar."
+    },
+    {
+     "t": [
+      "Ar⁺",
+      "SRIM"
+     ],
+     "h": "Vakuum texnologiyalari va ion işlov beriş",
+     "p": "Kremniy plastinalarini ion bilan tozalaş va spektrometrik nazorat; radiatsion şikastlanişni modellaştiriş."
+    },
+    {
+     "t": [
+      "TiO₂",
+      "CoFe₂O₄"
+     ],
+     "h": "Quyoş energetikasi va fotokataliz",
+     "p": "Quyoş termokimyoviy vodorodi, fotokatalitik qoplamalar, ferritlar."
+    },
+    {
+     "t": [
+      "¹⁸F-FDG"
+     ],
+     "h": "Yadro tibbiyoti",
+     "p": "GE MiniTrace tibbiy siklotronini ekspluatatsiya qiliş va radiofarmpreparatlar işlab çiqariş."
+    }
+   ],
+   "pub_title": "Tanlangan naşrlar",
+   "book_meta": "Monografiya · SpringerBriefs in Materials · Springer Nature, 2024 · yagona muallif",
+   "pub_note": "Naşrlarning töliq röyxati — Scopus profilida.",
+   "roles": {
+    "first": "birinçi muallif",
+    "senior": "katta muallif",
+    "co": "hammuallif"
+   },
+   "proj_title": "Joriy loyihalar",
+   "projs": [
+    {
+     "c": "UltraSi 7N",
+     "h": "Öta toza kremniy quymalari",
+     "p": "7N tozalikdagi kremniy oliş va aralaşmalar tarkibini nazorat qiliş."
+    },
+    {
+     "c": "CZ-80A",
+     "h": "Chokralskiy qurilmasini işga tuşiriş",
+     "p": "Vakuum tizimini tiklaş va dastlabki monokristall quymalarni oliş."
+    },
+    {
+     "c": "HEA / RHEA",
+     "h": "Aerokosmik qöllaş uçun yuqori entropiyali qotişmalar",
+     "p": "Uç xil peçda qiyosiy sintez, XRD, SEM/EDX va mikroqattiqlik böyiça attestatsiya."
+    },
+    {
+     "c": "Si · şarh",
+     "h": "Kremniyni tozalaş usullari şarhi",
+     "p": "Quyoş va elektron sifatli kremniy oliş texnologiyalari böyiça jamoaviy şarh maqola."
+    },
+    {
+     "c": "MoO₃ / OSC",
+     "h": "Organik yarimötkazgiç–oksid çegaralari",
+     "p": "Sankt-Peterburg davlat universiteti bilan hamkorlikdagi iş."
+    },
+    {
+     "c": "CoFe₂O₄",
+     "h": "Kobalt ferrit sintezi",
+     "p": "Magnit nanostrukturalarni oliş va tavsiflaş."
+    }
+   ],
+   "serv_title": "Ekspertiza va ilmiy hamjamiyat",
+   "servs": [
+    "Scientific Reports jurnali taqrizçisi",
+    "Applied Solar Energy jurnali taqrizçisi",
+    "Molekulyar va kristall tizimlardagi elektron, spin va kvant jarayonlari böyiça butunrossiya konferensiyasi dastur qömitasi a’zosi",
+    "Doktorantlarga ilmiy rahbarlik",
+    "Xalqaro hamkorlik: Rossiya, Hindiston, Belarus"
+   ],
+   "serv_note": "Hamkorlikdagi tadqiqotlar, taqrizçilik va ilmiy rahbarlik uçun oçiqman.",
+   "contact_title": "Boğlaniş",
+   "tg": "Telegramda yoziş",
+   "prof_title": "Ilmiy profillar",
+   "langs_title": "Tillar",
+   "langs": "Rus va özbek — erkin · ingliz — işçi daraja",
+   "foot_l": "Toşkent, Özbekiston",
+   "m_scopus_h": "h-indeks, Scopus",
+   "m_oa_cit": "iqtiboslar, OpenAlex",
+   "m_years": "yillik ilmiy faoliyat",
+   "metrics_note": "OpenAlex böyiça iqtiboslar va yangi naşrlar röyxati har oy avtomatik yangilanadi.",
+   "recent_title": "Yangi naşrlar",
+   "recent_note": "OpenAlex ma’lumotlari asosida avtomatik yangilanadi.",
+   "m_wos_h": "h-indeks, Web of Science",
+   "m_scholar_h": "h-indeks, Google Scholar",
+   "m_scopus_pubs": "Scopus dagi naşrlar"
+  },
+  "en": {
+   "inst": "S. A. Azimov Physical-Technical Institute · Academy of Sciences of Uzbekistan · Tashkent",
+   "name": "Utkirjon B. Sharopov",
+   "role": "<b>Principal Researcher</b><br>Professor · DSc in Physical and Mathematical Sciences",
+   "spec": "Speciality 01.04.04 — Physical Electronics",
+   "lede": "{Y} years of experimental work in solid-state physics and materials science: defects in wide-bandgap crystals, surface electron spectroscopy, vacuum technology, ultra-pure silicon and high-entropy alloys.",
+   "metrics_title": "Bibliometrics",
+   "dir_title": "Research directions",
+   "dirs": [
+    {
+     "t": [
+      "LiF",
+      "SiO₂",
+      "ZnO"
+     ],
+     "h": "Defects in wide-bandgap crystals",
+     "p": "Spectral analysis of colour centres and radiation-induced defects; electronic levels of solids."
+    },
+    {
+     "t": [
+      "XPS",
+      "UPS",
+      "MoO₃"
+     ],
+     "h": "Electron spectroscopy",
+     "p": "Electronic structure of surfaces and organic/oxide interfaces, including furan-phenylene co-oligomers."
+    },
+    {
+     "t": [
+      "Si 7N",
+      "CZ"
+     ],
+     "h": "Ultra-pure silicon",
+     "p": "Deep purification routes for silicon and Czochralski single-crystal growth."
+    },
+    {
+     "t": [
+      "NiCoCrFeAl",
+      "RHEA"
+     ],
+     "h": "High-entropy alloys",
+     "p": "Synthesis in arc, induction and solar furnaces; microstructure, phase composition and mechanical properties."
+    },
+    {
+     "t": [
+      "Ar⁺",
+      "SRIM"
+     ],
+     "h": "Vacuum technology and ion processing",
+     "p": "Ion cleaning of silicon wafers with spectrometric control; modelling of radiation damage."
+    },
+    {
+     "t": [
+      "TiO₂",
+      "CoFe₂O₄"
+     ],
+     "h": "Solar energy and photocatalysis",
+     "p": "Solar thermochemical hydrogen, photocatalytic coatings, ferrites."
+    },
+    {
+     "t": [
+      "¹⁸F-FDG"
+     ],
+     "h": "Nuclear medicine",
+     "p": "Operation of a GE MiniTrace medical cyclotron and radiopharmaceutical production."
+    }
+   ],
+   "pub_title": "Selected publications",
+   "book_meta": "Monograph · SpringerBriefs in Materials · Springer Nature, 2024 · sole author",
+   "pub_note": "Full publication list is available in the Scopus profile.",
+   "roles": {
+    "first": "first author",
+    "senior": "senior author",
+    "co": "co-author"
+   },
+   "proj_title": "Current projects",
+   "projs": [
+    {
+     "c": "UltraSi 7N",
+     "h": "Ultra-pure silicon ingots",
+     "p": "Producing 7N-purity silicon and controlling its impurity content."
+    },
+    {
+     "c": "CZ-80A",
+     "h": "Commissioning of a Czochralski furnace",
+     "p": "Vacuum system restoration and the first monocrystalline ingots."
+    },
+    {
+     "c": "HEA / RHEA",
+     "h": "High-entropy alloys for aerospace applications",
+     "p": "Comparative synthesis across three furnace types, characterised by XRD, SEM/EDX and Vickers hardness."
+    },
+    {
+     "c": "Si · review",
+     "h": "Review of silicon purification methods",
+     "p": "Collaborative review of routes to solar- and electronic-grade silicon."
+    },
+    {
+     "c": "MoO₃ / OSC",
+     "h": "Organic semiconductor–oxide interfaces",
+     "p": "Joint work with Saint Petersburg State University."
+    },
+    {
+     "c": "CoFe₂O₄",
+     "h": "Cobalt ferrite synthesis",
+     "p": "Preparation and characterisation of magnetic nanostructures."
+    }
+   ],
+   "serv_title": "Peer review and community",
+   "servs": [
+    "Reviewer for Scientific Reports",
+    "Reviewer for Applied Solar Energy",
+    "Programme committee member, All-Russian conference on electronic, spin and quantum processes in molecular and crystalline systems",
+    "Supervision of doctoral students",
+    "International collaborations: Russia, India, Belarus"
+   ],
+   "serv_note": "Open to joint research, peer review and doctoral supervision.",
+   "contact_title": "Contact",
+   "tg": "Message on Telegram",
+   "prof_title": "Research profiles",
+   "langs_title": "Languages",
+   "langs": "Russian and Uzbek — fluent · English — working level",
+   "foot_l": "Tashkent, Uzbekistan",
+   "m_scopus_h": "h-index, Scopus",
+   "m_oa_cit": "citations, OpenAlex",
+   "m_years": "years in research",
+   "metrics_note": "OpenAlex citations and the list of new publications update automatically every month.",
+   "recent_title": "New publications",
+   "recent_note": "Updated automatically from OpenAlex.",
+   "m_wos_h": "h-index, Web of Science",
+   "m_scholar_h": "h-index, Google Scholar",
+   "m_scopus_pubs": "papers in Scopus"
+  }
+ },
+ "recent_exclude_dois": []
+}
