@@ -1,0 +1,404 @@
+{
+ "h_index": 15,
+ "cited_by": 500,
+ "works_count": 62,
+ "works": [
+  {
+   "title": "Selective Nitric Acid Leaching of Vanadium from Spent Sulfuric Acid Catalysts: Extraction–Selectivity Trade-Off, Kinetic Assessment, and Residue Characterization",
+   "journal": "Journal of Sustainable Metallurgy",
+   "year": 2026,
+   "date": "2026-12-02",
+   "doi": "10.1007/s40831-026-01765-9",
+   "link": "https://doi.org/10.1007/s40831-026-01765-9",
+   "role": "co"
+  },
+  {
+   "title": "Beyond nitrogen: an oxygen-chemical-potential framework for defect-engineered TiO₂ nanotube architectures in energy conversion and environmental catalysis",
+   "journal": "Nanoscale Advances",
+   "year": 2026,
+   "date": "2026-11-24",
+   "doi": "10.1039/d6na00756b",
+   "link": "https://doi.org/10.1039/d6na00756b",
+   "role": "senior"
+  },
+  {
+   "title": "Влияние коллоидных растворов наночастиц оксидов металлов на развитие ростков риса",
+   "journal": "Cifra LLC Journals",
+   "year": 2026,
+   "date": "2026-11-19",
+   "doi": "10.60797/jae.2026.75.18",
+   "link": "https://doi.org/10.60797/jae.2026.75.18",
+   "role": "co"
+  },
+  {
+   "title": "Colloidal Stability and Rheological Behavior of h‐BN Nanoparticles in Transmission Oil",
+   "journal": "Chemical Engineering & Technology",
+   "year": 2026,
+   "date": "2026-09-01",
+   "doi": "10.1002/ceat.70311",
+   "link": "https://doi.org/10.1002/ceat.70311",
+   "role": "co"
+  },
+  {
+   "title": "Silicon production technologies: Historical evolution, energy and carbon footprint, and future perspectives",
+   "journal": "Journal of Alloys and Metallurgical Systems",
+   "year": 2026,
+   "date": "2026-08-22",
+   "doi": "10.1016/j.jalmes.2026.100271",
+   "link": "https://doi.org/10.1016/j.jalmes.2026.100271",
+   "role": "senior"
+  },
+  {
+   "title": "Silicon Purification: Purity, Energy and Environmental Trade-Offs Across Five Technological Routes",
+   "journal": "Mineral Processing and Extractive Metallurgy Review",
+   "year": 2026,
+   "date": "2026-08-19",
+   "doi": "10.1080/08827508.2026.2716681",
+   "link": "https://doi.org/10.1080/08827508.2026.2716681",
+   "role": "senior"
+  },
+  {
+   "title": "Mechanisms of impurity redistribution and removal in MG- Si during Tri-Arc melting",
+   "journal": "Solar Energy Materials and Solar Cells",
+   "year": 2026,
+   "date": "2026-07-03",
+   "doi": "10.1016/j.solmat.2026.114564",
+   "link": "https://doi.org/10.1016/j.solmat.2026.114564",
+   "role": "senior"
+  },
+  {
+   "title": "Fluorine‐Free White Glass‐Ceramic Enamels From Uzbek Mineral Feedstocks",
+   "journal": "International Journal of Applied Glass Science",
+   "year": 2026,
+   "date": "2026-06-25",
+   "doi": "10.1111/ijag.70048",
+   "link": "https://doi.org/10.1111/ijag.70048",
+   "role": "co"
+  },
+  {
+   "title": "Vacant Electronic States of Furan-Phenylene Co-Oligomer Films on the Surface of Molybdenum Oxide",
+   "journal": "Crystallography Reports",
+   "year": 2026,
+   "date": "2026-06-01",
+   "doi": "10.1134/s1063774526601127",
+   "link": "https://doi.org/10.1134/s1063774526601127",
+   "role": "co"
+  },
+  {
+   "title": "Mitigating Internal Gliding of a High-Voltage O3-Type Cathode via Na-Site Doping with High Ionic Potential Cations",
+   "journal": "Nano Letters",
+   "year": 2026,
+   "date": "2026-05-11",
+   "doi": "10.1021/acs.nanolett.6c01195",
+   "link": "https://doi.org/10.1021/acs.nanolett.6c01195",
+   "role": "co"
+  },
+  {
+   "title": "Mössbauer Study of Nanostructured Nd–Fe–B Alloys Produced by a Chemical Method",
+   "journal": "Crystallography Reports",
+   "year": 2026,
+   "date": "2026-04-01",
+   "doi": "10.1134/s1063774526600018",
+   "link": "https://doi.org/10.1134/s1063774526600018",
+   "role": "co"
+  },
+  {
+   "title": "Experimental and theoretical analysis of thermo-hydraulic performance of a solar-collector-based hydronic floor heating system under climatic conditions of Uzbekistan",
+   "journal": "Energy",
+   "year": 2026,
+   "date": "2026-02-17",
+   "doi": "10.1016/j.energy.2026.140399",
+   "link": "https://doi.org/10.1016/j.energy.2026.140399",
+   "role": "senior"
+  },
+  {
+   "title": "Thermal Synthesis and Structural Optimization of Fe₃BO₆ Nanoparticles for Improved Magnetic Performance in Nd–Fe–B Alloys",
+   "journal": "ChemistrySelect",
+   "year": 2026,
+   "date": "2026-01-01",
+   "doi": "10.1002/slct.202506112",
+   "link": "https://doi.org/10.1002/slct.202506112",
+   "role": "co"
+  },
+  {
+   "title": "Tailoring cobalt gradient distribution toward practical Ni95 cathode for high-energy-density lithium-ion battery",
+   "journal": "Joule",
+   "year": 2025,
+   "date": "2025-12-12",
+   "doi": "10.1016/j.joule.2025.102229",
+   "link": "https://doi.org/10.1016/j.joule.2025.102229",
+   "role": "co"
+  },
+  {
+   "title": "Carbon black-based nanofluids for enhanced convective heat transfer in parabolic trough collectors",
+   "journal": "Next Research",
+   "year": 2025,
+   "date": "2025-11-20",
+   "doi": "10.1016/j.nexres.2025.101116",
+   "link": "https://doi.org/10.1016/j.nexres.2025.101116",
+   "role": "co"
+  },
+  {
+   "title": "Comparative study of cobalt ferrite nanoparticles synthesized by solar and conventional methods",
+   "journal": "Journal of Alloys and Compounds",
+   "year": 2025,
+   "date": "2025-10-01",
+   "doi": "10.1016/j.jallcom.2025.184240",
+   "link": "https://doi.org/10.1016/j.jallcom.2025.184240",
+   "role": "first"
+  },
+  {
+   "title": "A New Approach to Synthesis of Ultrathin Hexagonal Boron Nitride Nanoparticles by Two-Stage Thermal Treatment",
+   "journal": "Crystallography Reports",
+   "year": 2025,
+   "date": "2025-10-01",
+   "doi": "10.1134/s106377452560111x",
+   "link": "https://doi.org/10.1134/s106377452560111x",
+   "role": "co"
+  },
+  {
+   "title": "Conduction Band Electronic States of Fluorine-Substituted Furan‒Phenylene Co-Oligomer Films on the Silicon and Zinc Oxide Surfaces",
+   "journal": "Crystallography Reports",
+   "year": 2025,
+   "date": "2025-10-01",
+   "doi": "10.1134/s1063774525601108",
+   "link": "https://doi.org/10.1134/s1063774525601108",
+   "role": "senior"
+  },
+  {
+   "title": "Nanostructured Nd-Fe-B permanent magnets via chemical synthesis: Challenging physical fabrication methods",
+   "journal": "Materials Chemistry and Physics",
+   "year": 2025,
+   "date": "2025-08-26",
+   "doi": "10.1016/j.matchemphys.2025.131485",
+   "link": "https://doi.org/10.1016/j.matchemphys.2025.131485",
+   "role": "senior"
+  },
+  {
+   "title": "LiF: past, present, and future in advanced material applications—insights into battery technology: a review",
+   "journal": "Ionics",
+   "year": 2025,
+   "date": "2025-06-21",
+   "doi": "10.1007/s11581-025-06491-y",
+   "link": "https://doi.org/10.1007/s11581-025-06491-y",
+   "role": "first"
+  },
+  {
+   "title": "Green synthesis of high-purity hexagonal boron nitride nanoparticles",
+   "journal": "Vacuum",
+   "year": 2025,
+   "date": "2025-05-05",
+   "doi": "10.1016/j.vacuum.2025.114386",
+   "link": "https://doi.org/10.1016/j.vacuum.2025.114386",
+   "role": "co"
+  },
+  {
+   "title": "Formation and Properties of Injecting Contacts Based on Molybdenum Oxide Films for Organic Electronic Devices",
+   "journal": "Bulletin of the Russian Academy of Sciences Physics",
+   "year": 2025,
+   "date": "2025-03-01",
+   "doi": "10.1134/s1062873824710134",
+   "link": "https://doi.org/10.1134/s1062873824710134",
+   "role": "senior"
+  },
+  {
+   "title": "New challenges for lithium fluoride: From dosimeter to solid-state batteries (review)",
+   "journal": "Next Materials",
+   "year": 2025,
+   "date": "2025-02-19",
+   "doi": "10.1016/j.nxmate.2025.100548",
+   "link": "https://doi.org/10.1016/j.nxmate.2025.100548",
+   "role": "first"
+  },
+  {
+   "title": "Defect Formation and Displacement of Atoms on the Surface of a LiF Crystal under Bombardment with Low-Energy Cesium Ions",
+   "journal": "Journal of Surface Investigation X-ray Synchrotron and Neutron Techniques",
+   "year": 2024,
+   "date": "2024-12-01",
+   "doi": "10.1134/s1027451024702215",
+   "link": "https://doi.org/10.1134/s1027451024702215",
+   "role": "first"
+  },
+  {
+   "title": "Tuning Surface Charge and Defects in Zinc Oxide Crystals Via Low-Energy Electron Irradiation",
+   "journal": "Journal of Surface Investigation X-ray Synchrotron and Neutron Techniques",
+   "year": 2024,
+   "date": "2024-12-01",
+   "doi": "10.1134/s1027451024702227",
+   "link": "https://doi.org/10.1134/s1027451024702227",
+   "role": "first"
+  },
+  {
+   "title": "Conduction band electronic states of ultrathin furan-phenylene co-oligomer on the surfaces of oxidized silicon and of layer-by-layer grown zinc oxide",
+   "journal": "Кристаллография",
+   "year": 2024,
+   "date": "2024-09-25",
+   "doi": "10.31857/s0023476124040139",
+   "link": "https://doi.org/10.31857/s0023476124040139",
+   "role": "senior"
+  },
+  {
+   "title": "Electronic States of the Conduction Band of Ultrathin Furan-Phenylene Co-Oligomer Films on the Surfaces of Oxidized Silicon and Layer-by-Layer Grown Zinc Oxide",
+   "journal": "Crystallography Reports",
+   "year": 2024,
+   "date": "2024-08-01",
+   "doi": "10.1134/s1063774524601266",
+   "link": "https://doi.org/10.1134/s1063774524601266",
+   "role": "senior"
+  },
+  {
+   "title": "Exploring electron energy dependencies in the formation of surface charge on ZnO crystals",
+   "journal": "Vacuum",
+   "year": 2024,
+   "date": "2024-06-14",
+   "doi": "10.1016/j.vacuum.2024.113395",
+   "link": "https://doi.org/10.1016/j.vacuum.2024.113395",
+   "role": "first"
+  },
+  {
+   "title": "Measurement Technique and Experimental Facility",
+   "journal": "SpringerBriefs in materials",
+   "year": 2024,
+   "date": "2024-05-28",
+   "doi": "10.1007/978-3-031-58850-1_2",
+   "link": "https://doi.org/10.1007/978-3-031-58850-1_2",
+   "role": "first"
+  },
+  {
+   "title": "Formation of Defects and Clusters on the Surface of ZnO Crystals Under Electron Irradiation",
+   "journal": "SpringerBriefs in materials",
+   "year": 2024,
+   "date": "2024-05-28",
+   "doi": "10.1007/978-3-031-58850-1_5",
+   "link": "https://doi.org/10.1007/978-3-031-58850-1_5",
+   "role": "first"
+  },
+  {
+   "title": "Formation of Defects and Clusters on the Surface of LiF Crystals Under Electron and Ion Irradiation",
+   "journal": "SpringerBriefs in materials",
+   "year": 2024,
+   "date": "2024-05-28",
+   "doi": "10.1007/978-3-031-58850-1_3",
+   "link": "https://doi.org/10.1007/978-3-031-58850-1_3",
+   "role": "first"
+  },
+  {
+   "title": "Formation of Defects and Clusters on the Surface of Crystals Si(111) And SiOx at Irradiation by Electrons and Ions",
+   "journal": "SpringerBriefs in materials",
+   "year": 2024,
+   "date": "2024-05-28",
+   "doi": "10.1007/978-3-031-58850-1_4",
+   "link": "https://doi.org/10.1007/978-3-031-58850-1_4",
+   "role": "first"
+  },
+  {
+   "title": "Review of Experimental and Theoretical Works on Defect Formation in Wide-Gap Crystals",
+   "journal": "SpringerBriefs in materials",
+   "year": 2024,
+   "date": "2024-05-28",
+   "doi": "10.1007/978-3-031-58850-1_1",
+   "link": "https://doi.org/10.1007/978-3-031-58850-1_1",
+   "role": "first"
+  },
+  {
+   "title": "Production of High-Coercive nanostructured Nd-Fe-B alloy by chemical method",
+   "journal": "Journal of Magnetism and Magnetic Materials",
+   "year": 2024,
+   "date": "2024-05-14",
+   "doi": "10.1016/j.jmmm.2024.172130",
+   "link": "https://doi.org/10.1016/j.jmmm.2024.172130",
+   "role": "co"
+  },
+  {
+   "title": "Плотность незаполненных электронных состояний сверхтонких слоев дибромо-биантрацена на поверхности послойно выращенного ZnO",
+   "journal": "Кристаллография",
+   "year": 2024,
+   "date": "2024-02-15",
+   "doi": "10.31857/s0023476124010197",
+   "link": "https://doi.org/10.31857/s0023476124010197",
+   "role": "senior"
+  },
+  {
+   "title": "Density of Unoccupied Electronic States of the Ultrathin Layers of Dibromo-Bianthracene on the Surface of Layer-by-Layer Grown ZnO",
+   "journal": "Crystallography Reports",
+   "year": 2024,
+   "date": "2024-02-01",
+   "doi": "10.1134/s1063774523601223",
+   "link": "https://doi.org/10.1134/s1063774523601223",
+   "role": "senior"
+  },
+  {
+   "title": "Surface Defects in Wide-Bandgap LiF, SiO2, and ZnO Crystals: Experiments and Simulations",
+   "journal": "SpringerBriefs in materials",
+   "year": 2024,
+   "date": "2024-01-01",
+   "doi": "10.1007/978-3-031-58850-1",
+   "link": "https://doi.org/10.1007/978-3-031-58850-1",
+   "role": "first"
+  },
+  {
+   "title": "New method of chemical synthesis for nanostructured Nd-Fe-B alloy",
+   "journal": "Journal of Magnetism and Magnetic Materials",
+   "year": 2023,
+   "date": "2023-11-26",
+   "doi": "10.1016/j.jmmm.2023.171562",
+   "link": "https://doi.org/10.1016/j.jmmm.2023.171562",
+   "role": "co"
+  },
+  {
+   "title": "Biogas Production based on Thermophilic Methanogenic Fermentation of Chicken Manure",
+   "journal": "Applied Solar Energy",
+   "year": 2023,
+   "date": "2023-10-01",
+   "doi": "10.3103/s0003701x23601874",
+   "link": "https://doi.org/10.3103/s0003701x23601874",
+   "role": "co"
+  },
+  {
+   "title": "Improvement of Heat Dissipation in Ag/Ni Substrates for Testing Cu-TiO2/TiO2-Modified Filters Using SERS Spectroscopy",
+   "journal": "Crystals",
+   "year": 2023,
+   "date": "2023-04-30",
+   "doi": "10.3390/cryst13050749",
+   "link": "https://doi.org/10.3390/cryst13050749",
+   "role": "co"
+  },
+  {
+   "title": "Comparative research fluorine and colloidal aggregate formation on the surface lithium fluoride thin films during electronic, ionic and thermal treatments",
+   "journal": "Vacuum",
+   "year": 2023,
+   "date": "2023-04-29",
+   "doi": "10.1016/j.vacuum.2023.112133",
+   "link": "https://doi.org/10.1016/j.vacuum.2023.112133",
+   "role": "first"
+  },
+  {
+   "title": "Formation of defects on the surface of LiF crystals under irradiation with different ions mass",
+   "journal": "Radiation effects and defects in solids",
+   "year": 2022,
+   "date": "2022-10-19",
+   "doi": "10.1080/10420150.2022.2133716",
+   "link": "https://doi.org/10.1080/10420150.2022.2133716",
+   "role": "first"
+  },
+  {
+   "title": "Electronic Structure-, Phonon Spectrum-, and Effective Mass- Related Thermoelectric Properties of PdXSn (X = Zr, Hf) Half Heuslers",
+   "journal": "Molecules",
+   "year": 2022,
+   "date": "2022-10-04",
+   "doi": "10.3390/molecules27196567",
+   "link": "https://doi.org/10.3390/molecules27196567",
+   "role": "co"
+  },
+  {
+   "title": "First principles calculations to investigate Li-based quaternary Heusler compounds LiHfCoX (X = Ge, Sn) for thermoelectric applications",
+   "journal": "Physica Scripta",
+   "year": 2022,
+   "date": "2022-09-12",
+   "doi": "10.1088/1402-4896/ac8c70",
+   "link": "https://doi.org/10.1088/1402-4896/ac8c70",
+   "role": "co"
+  }
+ ],
+ "fetched": "2026-12-13"
+}
